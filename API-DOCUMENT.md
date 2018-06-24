@@ -1,1 +1,1 @@
-## Post
+### [POST](https://github.com/YongPilMoon/blog-backend/wiki/Post)
