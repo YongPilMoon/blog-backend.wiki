@@ -45,7 +45,7 @@
 | tags<br> (required) | string array | 게시물 태그(","으로 구분) |
 
 ### Response
-```
+```javascript
 {
     "tags": [
         "etc"
