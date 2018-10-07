@@ -57,3 +57,37 @@
     "__v": 0
 }  
 ```
+
+## PostUpdate
+### PATCH
+> /api/posts
+
+ 게시물 데이터를 수정합니다.
+### Request
+#### Headers
+| key | type | description |
+|----------------|--------|------------------------|
+| Token<br> (required) | string | 로그인시 발급되는 토큰 |
+
+#### Body Parameters
+| key | type | description |
+|----------------|--------|------------------------|
+| title<br> | string | 게시물 제목 |
+| body<br>  | string | 게시물 내용 |
+| tags<br>  | string array | 게시물 태그(","으로 구분) |
+| mainImg<br>  | string | 게시물 대표 이미지 |
+
+### Response
+```javascript
+{
+    "tags": [
+        "etc"
+    ],
+    "publishedDate": "2018-06-24T07:39:35.087Z",
+    "_id": "5b2f863b592d1ee08a3621e7",
+    "title": "안녕",
+    "body": "하세요",
+    "mainImg": "https://res.cloudinary.com/daqk5u0dg/image/upload/v1536911839/sample.jpg",
+    "__v": 0
+}  
+```
